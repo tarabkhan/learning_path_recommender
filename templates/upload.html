@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block title %}
+
+Upload Dataset
+
+{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+Upload Datasets
+
+</h2>
+
+<form method="POST"
+      enctype="multipart/form-data">
+{% csrf_token %}
+<div class="mb-3">
+
+<label class="form-label">
+
+Training Dataset
+
+</label>
+
+<input
+type="file"
+class="form-control"
+name="train_file">
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+
+Testing Dataset
+
+</label>
+
+<input
+type="file"
+class="form-control"
+name="test_file">
+
+</div>
+
+<button
+class="btn btn-primary">
+
+Upload Datasets
+
+</button>
+
+</form>
+
+{% endblock %}
